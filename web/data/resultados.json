@@ -1,6 +1,6 @@
 {
   "_descripcion": "Resultados Mundial 2026. Actualizado automaticamente por motor/descargar_resultados.py.",
-  "ultima_actualizacion": "2026-12-10T09:59:39Z",
+  "ultima_actualizacion": "2026-12-11T03:05:35Z",
   "marcadores": [
     {
       "match_id": 1,
@@ -974,10 +974,6 @@
       "Switzerland",
       "USA"
     ],
-    "final": [
-      "Argentina",
-      "Spain"
-    ],
     "1/4": [
       "Argentina",
       "Belgium",
@@ -1005,6 +1001,10 @@
       "Spain",
       "Switzerland",
       "USA"
+    ],
+    "final": [
+      "Argentina",
+      "Spain"
     ]
   },
   "honor": {
