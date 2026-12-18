@@ -1,6 +1,6 @@
 {
   "_descripcion": "Resultados Mundial 2026. Actualizado automaticamente por motor/descargar_resultados.py.",
-  "ultima_actualizacion": "2026-12-18T01:36:14Z",
+  "ultima_actualizacion": "2026-12-18T07:08:12Z",
   "marcadores": [
     {
       "match_id": 1,
@@ -952,19 +952,11 @@
       "Switzerland",
       "USA"
     ],
-    "final": [
+    "semis": [
       "Argentina",
-      "Spain"
-    ],
-    "1/4": [
-      "Argentina",
-      "Belgium",
       "England",
       "France",
-      "Morocco",
-      "Norway",
-      "Spain",
-      "Switzerland"
+      "Spain"
     ],
     "1/16": [
       "Algeria",
@@ -1000,11 +992,19 @@
       "Switzerland",
       "USA"
     ],
-    "semis": [
+    "final": [
       "Argentina",
+      "Spain"
+    ],
+    "1/4": [
+      "Argentina",
+      "Belgium",
       "England",
       "France",
-      "Spain"
+      "Morocco",
+      "Norway",
+      "Spain",
+      "Switzerland"
     ]
   },
   "honor": {
